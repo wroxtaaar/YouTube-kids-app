@@ -2,6 +2,5 @@
 #   keyword: <words>   youtube: <link>   home: <link> | <title>
 
 keyword: tom and jerry
-keyword: the road runner show
 keyword: flash
 
